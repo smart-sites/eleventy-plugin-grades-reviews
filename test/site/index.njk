@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Reviews</title></head>
+<body>
+<h1>What our customers say</h1>
+{% gradesReviews "3f2b8c1e-9a47-4d6b-8e21-5c7a0d9b4f10" %}
+<p>Rated {% gradesReviews "gk_pub_demo", "pill" %} by customers.</p>
+{% gradesReviews "gk_pub_demo", { type: "carousel", theme: "dark", showRatingWord: true } %}
+</body>
+</html>

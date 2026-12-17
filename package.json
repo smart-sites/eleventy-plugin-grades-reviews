@@ -1,0 +1,52 @@
+{
+  "name": "eleventy-plugin-grades-reviews",
+  "version": "1.0.0",
+  "description": "Grades.com reviews for Eleventy (11ty): a gradesReviews shortcode that shows your Google reviews and reviews from other sites with a Grades.com review widget.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "license": "MIT",
+  "author": "Grades.com <support@grades.com> (https://www.grades.com)",
+  "homepage": "https://www.grades.com/integrations",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/smart-sites/eleventy-plugin-grades-reviews.git"
+  },
+  "bugs": "https://github.com/smart-sites/eleventy-plugin-grades-reviews/issues",
+  "keywords": [
+    "eleventy-plugin",
+    "eleventy",
+    "11ty",
+    "grades.com",
+    "grades",
+    "reviews",
+    "google reviews",
+    "review widget",
+    "testimonials",
+    "star rating",
+    "ratings",
+    "reputation",
+    "shortcode"
+  ],
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/plugin.test.js"
+  },
+  "peerDependencies": {
+    "@11ty/eleventy": ">=1.0.0"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}
